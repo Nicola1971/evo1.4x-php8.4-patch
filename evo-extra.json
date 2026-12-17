@@ -1,0 +1,8 @@
+{
+  "name": "Evo 1.4.x PHP 8.4 patch",
+  "type": "files",
+  "category": "Core",
+  "description": "PHP 8.4 compatibility fixes for Evolution CMS 1.4.x core and bundled extras",
+  "author": "Nicola1971",
+  "install_dirs": ["manager/includes", "manager/actions"]
+}
